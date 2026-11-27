@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NoVaMas | Inicio</title>
+<link rel="stylesheet" href="estilos.css">
+
+<style>
+
+/* ACCESOS A LAS SECCIONES */
+
+.shop-sections {
+    padding: 70px 6%;
+}
+
+.shop-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.shop-title h2 {
+    font-size: 27px;
+    font-weight: 400;
+    letter-spacing: 5px;
+}
+
+.shop-title p {
+    font-size: 11px;
+    color: #888;
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.shop-card {
+    position: relative;
+    height: 480px;
+    overflow: hidden;
+}
+
+.shop-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.shop-card:hover img {
+    transform: scale(1.05);
+}
+
+.shop-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 40%,
+        rgba(0,0,0,.65)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 35px 15px;
+    color: white;
+}
+
+.shop-overlay h3 {
+    font-size: 27px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.shop-button {
+    border: 1px solid white;
+    padding: 13px 30px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: white;
+    transition: .3s;
+}
+
+.shop-button:hover {
+    background: white;
+    color: black;
+}
+
+@media(max-width: 800px) {
+    .shop-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-card {
+        height: 430px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CABECERA -->
+
+<header>
+    <a class="logo" href="index.html">NoVaMas</a>
+
+    <nav>
+        <a class="active" href="index.html">INICIO</a>
+        <a href="hombre.html">HOMBRE</a>
+        <a href="mujer.html">MUJER</a>
+        <a href="accesorios.html">ACCESORIOS</a>
+    </nav>
+</header>
+
+<!-- PORTADA -->
+
+<section class="hero"
+style="background-image:linear-gradient(#0002,#0003),url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1800')">
+
+    <div>
+        <h1>NoVaMas</h1>
+        <p>THE NEW GENERATION OF FASHION</p>
+        <a href="#categorias">DESCUBRIR</a>
+    </div>
+
+</section>
+
+<!-- ACCESOS A LAS TIENDAS -->
+
+<section class="shop-sections" id="categorias">
+
+    <div class="shop-title">
+        <h2>EXPLORE NoVaMas</h2>
+        <p>ELIGE TU ESTILO</p>
+    </div>
+
+    <div class="shop-grid">
+
+        <!-- HOMBRE -->
+
+        <div class="shop-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900"
+            alt="Colección de hombre">
+
+            <div class="shop-overlay">
+                <h3>HOMBRE</h3>
+
+                <a href="hombre.html" class="shop-button">
+                    VER COLECCIÓN
+                </a>
+            </div>
+
+        </div>
+
+        <!-- MUJER -->
+
+        <div class="shop-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900"
+            alt="Colección de mujer">
+
+            <div class="shop-overlay">
+                <h3>MUJER</h3>
+
+                <a href="mujer.html" class="shop-button">
+                    VER COLECCIÓN
+                </a>
+            </div>
+
+        </div>
+
+        <!-- ACCESORIOS -->
+
+        <div class="shop-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=900"
+            alt="Accesorios y joyería">
+
+            <div class="shop-overlay">
+                <h3>ACCESORIOS</h3>
+
+                <a href="accesorios.html" class="shop-button">
+                    VER COLECCIÓN
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NOVEDADES -->
+
+<section class="section-title">
+    <h1>NEW ARRIVALS</h1>
+    <p>DESCUBRE NUESTRA NUEVA COLECCIÓN</p>
+</section>
+
+<section class="products">
+
+    <div class="product-grid">
+
+        <a class="product" href="hombre.html">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700">
+            <h3>OVERSIZE T-SHIRT</h3>
+            <p>24,99 €</p>
+        </a>
+
+        <a class="product" href="mujer.html">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700">
+            <h3>WOMAN COLLECTION</h3>
+            <p>39,99 €</p>
+        </a>
+
+        <a class="product" href="hombre.html">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700">
+            <h3>LEATHER JACKET</h3>
+            <p>89,99 €</p>
+        </a>
+
+        <a class="product" href="accesorios.html">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700">
+            <h3>JEWELRY COLLECTION</h3>
+            <p>19,99 €</p>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- BANNER -->
+
+<section class="banner">
+    <div>
+        <h2>BE DIFFERENT.</h2>
+        <p>FOUR MINDS. ONE BRAND.</p>
+    </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+    <h2>NoVaMas</h2>
+
+    <div class="footer-links">
+        <a href="index.html">INICIO</a>
+        <a href="hombre.html">HOMBRE</a>
+        <a href="mujer.html">MUJER</a>
+        <a href="accesorios.html">ACCESORIOS</a>
+    </div>
+
+    <p>© 2026 NoVaMas. TODOS LOS DERECHOS RESERVADOS.</p>
+</footer>
+
+</body>
+</html>
